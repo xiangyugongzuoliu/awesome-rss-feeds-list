@@ -5,7 +5,7 @@
     <dateCreated>Fri, 08 May 2026 02:53:22 +0000</dateCreated>
   </head>
   <body>
-    <outline type="rss" text="RSS" title="RSS" xmlUrl="https://changelog.com/gotime/feed" />
+    <outline type="rss" text="Go Time: Golang, Software Engineering" title="Go Time: Golang, Software Engineering" xmlUrl="https://changelog.com/gotime/feed" />
     <outline type="rss" text="Discovery" title="Discovery" xmlUrl="https://podcasts.files.bbci.co.uk/p002w557.rss" />
     <outline type="rss" text="Hidden Brain" title="Hidden Brain" xmlUrl="https://feeds.npr.org/510308/podcast.xml" />
     <outline type="rss" text="How I Built This with Guy Raz" title="How I Built This with Guy Raz" xmlUrl="https://feeds.npr.org/510313/podcast.xml" />
@@ -13,10 +13,10 @@
     <outline type="rss" text="Podcast – Software Engineering Daily" title="Podcast – Software Engineering Daily" xmlUrl="https://softwareengineeringdaily.com/category/podcast/feed" />
     <outline type="rss" text="Radiolab" title="Radiolab" xmlUrl="http://feeds.wnyc.org/radiolab" />
     <outline type="rss" text="The Knowledge Project" title="The Knowledge Project" xmlUrl="https://feeds.megaphone.fm/FSMI7575968096" />
-    <outline type="rss" text="RSS" title="RSS" xmlUrl="https://lexfridman.com/feed/podcast" />
-    <outline type="rss" text="RSS" title="RSS" xmlUrl="https://pythonbytes.fm/episodes/rss" />
-    <outline type="rss" text="RSS" title="RSS" xmlUrl="https://rss.art19.com/techmeme-ridehome" />
-    <outline type="rss" text="RSS" title="RSS" xmlUrl="https://seradio.libsyn.com/rss" />
+    <outline type="rss" text="Lex Fridman Podcast" title="Lex Fridman Podcast" xmlUrl="https://lexfridman.com/feed/podcast" />
+    <outline type="rss" text="Python Bytes" title="Python Bytes" xmlUrl="https://pythonbytes.fm/episodes/rss" />
+    <outline type="rss" text="Tech Brew Ride Home" title="Tech Brew Ride Home" xmlUrl="https://rss.art19.com/techmeme-ridehome" />
+    <outline type="rss" text="Software Engineering Radio - the podcast for professional software developers" title="Software Engineering Radio - the podcast for professional software developers" xmlUrl="https://seradio.libsyn.com/rss" />
     <outline type="rss" text="RSS" title="RSS" xmlUrl="https://www.relay.fm/mpu/feed" />
     <outline type="rss" text="Software Engineering Radio - The Podcast for Professional Software Developers" title="Software Engineering Radio - The Podcast for Professional Software Developers" xmlUrl="http://feeds.feedburner.com/se-radio" />
     <outline type="rss" text="The Stack Overflow Podcast" title="The Stack Overflow Podcast" xmlUrl="https://feeds.simplecast.com/XA_851k3" />
@@ -64,12 +64,12 @@
     <outline type="rss" text="Throughline" title="Throughline" xmlUrl="https://feeds.npr.org/510333/podcast.xml" />
     <outline type="rss" text="You Must Remember This" title="You Must Remember This" xmlUrl="https://feeds.megaphone.fm/YMRT7068253588" />
     <outline type="rss" text="The Tim Ferriss Show" title="The Tim Ferriss Show" xmlUrl="https://rss.art19.com/tim-ferriss-show" />
-    <outline type="rss" text="RSS" title="RSS" xmlUrl="https://pythonhunter.org/episodes/feed.xml" />
-    <outline type="rss" text="RSS" title="RSS" xmlUrl="https://www.disruptingjapan.com/feed/podcast" />
+    <outline type="rss" text="捕蛇者说" title="捕蛇者说" xmlUrl="https://pythonhunter.org/episodes/feed.xml" />
+    <outline type="rss" text="Disrupting Japan" title="Disrupting Japan" xmlUrl="https://www.disruptingjapan.com/feed/podcast" />
     <outline type="rss" text="Dwarkesh Patel" title="Dwarkesh Patel" xmlUrl="https://www.dwarkeshpatel.com/feed" />
     <outline type="rss" text="Podcast - All TWiT.tv Shows" title="Podcast - All TWiT.tv Shows" xmlUrl="https://feeds.twit.tv/brickhouse.xml" />
-    <outline type="rss" text="RSS" title="RSS" xmlUrl="https://behindthetech.libsyn.com/rss" />
-    <outline type="rss" text="RSS" title="RSS" xmlUrl="https://armscontrolwonk.libsyn.com/rss" />
+    <outline type="rss" text="Behind The Tech with Kevin Scott" title="Behind The Tech with Kevin Scott" xmlUrl="https://behindthetech.libsyn.com/rss" />
+    <outline type="rss" text="Arms Control Wonk" title="Arms Control Wonk" xmlUrl="https://armscontrolwonk.libsyn.com/rss" />
     <outline type="rss" text="Duct Tape Marketing" title="Duct Tape Marketing" xmlUrl="https://ducttape.libsyn.com/rss" />
     <outline type="rss" text="Essential Tennis Podcast - Instruction, Lessons, Tips" title="Essential Tennis Podcast - Instruction, Lessons, Tips" xmlUrl="https://feed.podbean.com/essentialtennis/feed.xml" />
     <outline type="rss" text="Probably Science" title="Probably Science" xmlUrl="https://probablyscience.libsyn.com/rss" />
